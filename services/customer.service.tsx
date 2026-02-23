@@ -11,6 +11,8 @@ export const fetchCustomers = async (
     type?: string;
     search_text?:string,
     currency?:string,
+
+    
   }
 ) => {
   try {
