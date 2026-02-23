@@ -1,0 +1,54 @@
+.color-picker {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  font-family: 'Inter';
+
+  .color-label {
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--black);
+    margin-bottom: 4px;
+  }
+
+  .color-box-wrapper {
+    display: flex;
+    gap: 10px;
+
+    .color-box {
+      width: 40px;
+      height: 40px;
+      border-radius: 6px;
+      border: 1px solid var(--border-default);
+      position: relative;
+      cursor: pointer;
+      overflow: hidden;
+
+      .color-input {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        opacity: 0;
+        cursor: pointer;
+      }
+    }
+
+    .color-value {
+      font-weight: 400;
+      font-size: 16px;
+      color: var(--edit-icon);
+    }
+  }
+}
+
+.color-picker.compact-picker {
+  .color-box-wrapper{
+  .color-box {
+    width: 30px;  // 🟩 custom size
+    height: 30px;
+  }
+  }
+
+}

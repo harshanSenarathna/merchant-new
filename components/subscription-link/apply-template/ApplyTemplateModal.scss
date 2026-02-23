@@ -1,0 +1,47 @@
+.apply-template-modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+
+  .modal-content {
+    background: #fff;
+    border-radius: 8px;
+    padding: 24px;
+    width: 780px;
+    max-width: 90%;
+  }
+
+  h3 {
+    font-family: 'SFProDisplayMedium';
+    margin-bottom: 16px;
+    font-size: 24px;
+    color: var(--title);
+  }
+
+  .template-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .modal-actions{
+    display: flex;
+    justify-content: flex-end;
+  }
+
+  .close-button {
+    font-family: 'Inter';
+    font-weight: 600;
+    font-size: 14px;
+    margin-top: 16px;
+    padding: 8px 16px;
+    border: 1px solid var(--edit-icon);
+    border-radius: 4px;
+    cursor: pointer;
+    text-align: center;
+  }
+}

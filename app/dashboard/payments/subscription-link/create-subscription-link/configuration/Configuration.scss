@@ -1,0 +1,33 @@
+.color-settings-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom:1rem;
+
+  .row {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+  }
+
+  .empty-cell {
+    // ensures invisible cell takes up space
+    visibility: hidden;
+  }
+
+  @media (max-width: 900px) {
+    .row {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    .empty-cell {
+      display: none; // hide on smaller screens
+    }
+  }
+
+  @media (max-width: 600px) {
+    .row {
+      grid-template-columns: 1fr;
+    }
+  }
+}

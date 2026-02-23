@@ -1,0 +1,117 @@
+.stat-cards {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border: 1px solid var(--gray-200);
+  border-radius: 12px;
+  padding: 1rem;
+  background-color: white;
+  width: 100%;
+  max-width: 296.4px;
+  min-width: 180px;
+
+  &__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  &__title {
+    font-size: 12px;
+    color: var(--gray-700);
+    font-family: 'Inter';
+    font-weight: 400;
+  }
+
+  &__icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 9999px;
+    border: 1px solid var(--gray-200);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  &__value {
+    font-family: 'Inter';
+    font-weight: 600;
+    font-size: 24px;
+    color: var(--text-label);
+  }
+
+  &__change {
+    display: flex;
+    align-items: center;
+    font-size: 12px;
+    font-family: 'Inter';
+    gap: 6px;
+    color: var(--success-600);
+  }
+
+  &__change-pill {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    background-color: var(--success-50);
+    color: var(--success);
+    font-weight: 500;
+    padding: 2px 8px;
+    border-radius: 9999px;
+    height: 20px;
+  }
+
+  &__change-label {
+    font-weight: 400;
+    color: var(--success-600);
+  }
+
+  &.success {
+    .stat-cards__icon {
+      background-color: var(--bg-success);
+      color: var(--selected);
+    }
+
+  }
+
+  &.upcoming {
+    .stat-cards__icon {
+      background-color: var(--bg-upcoming);
+      color: var(--icon-upcoming);
+    }
+
+  }
+
+  &.churn {
+    .stat-cards__icon {
+      background-color: var(--bg-churn);
+      color: var(--icon-churn);
+    }
+
+  }
+
+  &.outstanding {
+    .stat-cards__icon {
+      background-color: var(--bg-outstanding);
+      color: var(--icon-outstanding);
+    }
+
+  }
+
+    &.failed {
+    .stat-cards__icon {
+      background-color: var(--bg-failed);
+      color: var(--icon-failed);
+    }
+
+    .stat-cards__change-pill{
+      background-color: var(--bg-failed);
+      color: var(--icon-failed);
+    }
+
+    .stat-cards__change-label {
+      color: var(--icon-failed);
+    }
+
+  }
+}

@@ -1,0 +1,48 @@
+.template-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  border: 1px solid var(--border-light);
+  padding: 12px 16px;
+  border-radius: 4px;
+
+  .template-info{
+    display: flex;
+    gap: 10px;
+  }
+  .template-image{
+    width: 42px;
+    height: 42px;
+  }
+
+  .plan-name{
+    font-family: 'Inter';
+    font-weight: 500;
+    font-size: 14px;
+    color: var(--black);
+  }
+
+  .template-details{
+    display: flex;
+    gap:24px;
+    font-family: 'Inter';
+    font-weight: 400;
+    font-size: 10px;
+    color: var(--gray-hard);
+  }
+  .apply-btn {
+    font-family: 'Inter';
+    font-weight: 600;
+    font-size: 14px;
+    padding: 8px 16px;
+    background-color: var(--main);
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+
+    &:hover {
+      background-color: #006d42;
+    }
+  }
+}

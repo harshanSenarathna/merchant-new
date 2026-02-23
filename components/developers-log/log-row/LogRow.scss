@@ -1,0 +1,25 @@
+.log-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 5px;
+  font-family: 'SFProDisplayMedium';
+  font-size: 16px;
+  color: var(--log-row);
+  cursor: pointer;
+
+  &:hover{
+    background-color: var(--border-light);
+  }
+
+  .log-row-left{
+    display: flex;
+    gap: 16px;
+
+    .log-method{
+      width: 50;
+    }
+  }
+
+
+}

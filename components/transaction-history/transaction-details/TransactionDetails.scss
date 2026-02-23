@@ -1,0 +1,47 @@
+.transaction-details-title{
+  font-family: 'SFProDisplayMedium';
+  font-size: 24px;
+  color: var(--title);
+  border-bottom: 1px solid var(--border-light);
+  margin-bottom: 1rem;
+}
+
+.details-grid {
+  display: grid;
+  gap: 14px;
+
+.grid-rows {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-family: 'SFProDisplayMedium';
+
+    .label {
+      color: var(--gray-hard);
+      font-size: 16px;
+
+    }
+
+    .value {
+      color: var(--title);
+      font-size: 16px;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+
+      .copy{
+        color: var(--border-light);
+        cursor: pointer;
+
+        &:hover {
+          color: #000;
+        }
+      }
+
+      .visa-icon{
+        width: 28px;
+        height: 16px;
+      }
+    }
+  }
+}

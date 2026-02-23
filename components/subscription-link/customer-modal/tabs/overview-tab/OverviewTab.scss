@@ -1,0 +1,180 @@
+.overview-tab {
+  .overview-row {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+    margin-bottom: 1.15rem;
+    &:last-child { margin-bottom: 0; }
+  }
+  .overview-block {
+    flex: 1;
+    padding: 17px;
+    border-radius: 5px;
+    border: 1px solid var(--border-light);
+    min-width: 350px;
+    min-height: 160px;
+
+    &.block-accent {
+      background-color: var(--status-success);
+    }
+    &.block-card {
+      background: var(--white);
+    }
+
+    .tag {
+      font-family: 'Inter';
+      font-size: 12px;
+      font-weight: 400;
+      color: var(--gray-hard);
+    }
+    .amount, .date {
+      font-family: 'Inter';
+      font-size: 32px;
+      font-weight: 600;
+      margin-bottom: 0.8rem;
+      color: var(--selected);
+      transition: color .11s;
+    }
+    .date { color: var(--title); }
+    .user-box, .card-flex {
+      background: var(--white);
+      border-radius: 4px;
+      border: 1px solid var(--border-light);
+      padding: 9px 12px;
+      display: flex;
+      align-items: center;
+      max-height: 47px;
+    }
+    .avatar {
+      background: var(--selected);
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Inter';
+      font-weight: 500;
+      font-size: 14px;
+      color: var(--block-avatar);
+      margin-right: 11px;
+    }
+    .user-name-role {
+      .user-name {
+        font-family: 'Inter';
+        font-size: 14px;
+        font-weight: 500;
+      }
+      .email {
+        font-family: 'Inter';
+        font-size: 10px;
+        font-weight: 400;
+        color: var(--gray-hard);
+      }
+    }
+    .card-flex{
+      display: flex;
+      justify-content: space-between;
+      .card-masked{
+        font-family: 'Inter';
+        font-size: 14px;
+        font-weight: 500;
+      }
+      .expires{
+        font-family: 'Inter';
+        font-size: 10px;
+        font-weight: 400;
+        color: var(--gray-hard);
+      }
+    }
+  }
+
+  // Dynamic backgrounds for block
+  .overview-block.block-accent.success,
+  .overview-block.block-accent.approved,
+  .overview-block.block-accent.live,
+  .overview-block.block-accent.active,
+  .overview-block.block-accent.pending-activation,
+  .overview-block.block-accent.completed,
+  .overview-block.block-accent.upcoming-renewal {
+    background-color: var(--status-success);
+
+    .amount { color: var(--success); }
+    .avatar { background-color: var(--success); }
+  }
+  .overview-block.block-accent.failed,
+  .overview-block.block-accent.inactive,
+  .overview-block.block-accent.cancelled,
+  .overview-block.block-accent.expired,
+  .overview-block.block-accent.overdue,
+  .overview-block.block-accent.refunded {
+    background-color: var(--status-failed);
+
+    .amount { color: var(--failed); }
+    .avatar { background-color: var(--failed); }
+  }
+  .overview-block.block-accent.pending,
+  .overview-block.block-accent.paused,
+  .overview-block.block-accent.due,
+  .overview-block.block-accent.partially-paid,
+  .overview-block.block-accent.payment-retry-scheduled {
+    background-color: var(--status-pending);
+
+    .amount { color: var(--pending); }
+    .avatar { background-color: var(--pending); }
+  }
+  .overview-block.block-accent.na,
+  .overview-block.block-accent.chargeback-disputed {
+    background-color: var(--status-na);
+
+    .amount { color: var(--na); }
+    .avatar { background-color: var(--na); }
+  }
+  .overview-block.block-accent.trialing {
+    background-color: var(--status-trialing);
+
+    .amount { color: var(--trialing); }
+    .avatar { background-color: var(--trialing); }
+  }
+
+  .overview-billing {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    width: 390px;
+    margin-left: auto;
+  }
+  .overview-billing-breakdown {
+    width: 100%;
+    .overview-billing-item {
+      display: flex;
+      justify-content: space-between;
+      font-family: 'Inter';
+      font-weight: 400;
+      font-size: 13px;
+      color: var(--gray-hard, #555);
+      padding: 2px 0;
+      width: 100%;
+    }
+  }
+  .overview-next-payment-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid var(--border-default, #e0e0e0);
+    padding-top: 1.2rem;
+    margin-top: 1.2rem;
+    font-family: 'Inter';
+    color: var(--amount, #111);
+    width: 100%;
+
+    .next-payment-label {
+      font-size: 1.12rem;
+      font-weight: 500;
+    }
+    .next-payment-amount {
+      font-size: 1.5rem;
+      font-weight: 700;
+    }
+  }
+}

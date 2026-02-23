@@ -1,0 +1,38 @@
+.status {
+  display: inline-block;
+  width: 66px;
+  height: 17px;
+  font-family: 'Inter';
+  font-size: 12px;
+  font-weight: 500;
+  padding-right: 8px;
+  padding-left: 8px;
+  border-radius: 2px;
+  text-transform: uppercase;
+  color: white;
+  line-height: 145%;
+  letter-spacing: -0.5%;
+  box-sizing: border-box; 
+  white-space: nowwrap;
+
+  
+  &.ok {
+    background-color: var(--status-success);
+    color: var(--success);
+  }
+
+  &.error {
+    background-color: var(--status-error);
+    color: var(--error);
+  }
+
+  &.pending {
+    background-color: var(--status-warning);
+    color: var(--warning);
+  }
+
+  &.unknown {
+    background-color: #d1d5db;
+    color: #000;
+  }
+}

@@ -1,0 +1,14 @@
+.input-with-label {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  align-items: start; 
+  gap: 8px;
+}
+
+.input-label {
+  font-family: 'PoppinsRegular';
+  font-size: 13px;
+  color: var(--gray-900);
+  white-space: normal;
+  word-break: break-word;
+}

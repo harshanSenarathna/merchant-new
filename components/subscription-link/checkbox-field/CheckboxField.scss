@@ -1,0 +1,16 @@
+.checkbox-field {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11px;
+  font-family: 'Inter';
+  font-weight: 500;
+  margin-bottom: 0.4rem;
+  color: var(--gray-800);
+
+  input[type='checkbox'] {
+    width: 14px;
+    height: 14px;
+    accent-color: var(--gray-800); // optional color
+  }
+}

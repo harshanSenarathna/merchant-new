@@ -1,0 +1,76 @@
+.date-popup-container {
+  width: 320px;
+  font-family: 'Inter', sans-serif;
+}
+
+.calendar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem 0;
+  font-weight: 500;
+
+  button {
+    background: none;
+    border: none;
+    font-size: 1.25rem;
+    cursor: pointer;
+  }
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 6px;
+  padding-top: 0.5rem;
+}
+
+.calendar-cell {
+  text-align: center;
+  padding: 0.6rem 0;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 400;
+
+  &.header {
+    font-weight: 500;
+    color: #888;
+    cursor: default;
+    padding: 0.4rem 0;
+  }
+
+  &.empty {
+    color: #ccc;
+    cursor: default;
+  }
+
+  &.in-range {
+    background-color: #d1fae5; // Light green
+    color: #111;
+  }
+
+  &.selected-start,
+  &.selected-end {
+    background-color: #34d399; // Green
+    color: white;
+    font-weight: 600;
+    border-radius: 8px;
+  }
+
+  &:hover:not(.header):not(.empty) {
+    background-color: #f0fdf4;
+  }
+}
+
+.apply-btn {
+  margin-top: 0.75rem;
+  padding: 0.5rem 1rem;
+  background-color: #34d399;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: 500;
+  cursor: pointer;
+  float: right;
+}

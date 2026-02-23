@@ -1,0 +1,53 @@
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.row1 {
+  border-bottom: 1px solid var(--border-light);
+  flex-wrap: wrap;
+}
+
+.customer-name-container {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.back-icon {
+  cursor: pointer;
+  font-size: 35px;
+  color: var(--title);
+
+  &:hover {
+    color: var(--primary-light);
+  }
+}
+
+.customer-name {
+  font-family: 'SFProDisplayMedium';
+  font-size: 35px;
+  color: var(--title);
+  margin-right: 10px;
+}
+
+.customer-info {
+  display: flex;
+  gap: 8px;
+  font-family: 'SFProDisplayMedium';
+  color: var(--gray-hard);
+  font-size: 16px;
+}
+
+.copy-icon {
+  cursor: pointer;
+  font-size: 20px;
+  color: var(--border-light);
+  transition: color 0.2s;
+
+  &:hover {
+    color: var(--primary);
+  }
+}

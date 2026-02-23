@@ -1,0 +1,56 @@
+.pagination {
+  margin-top: 20px;
+  display: flex;
+  gap: 5px;
+  justify-content: center;
+
+button {
+  padding: 8px 12px;
+  border: 1px solid var(--border-default);
+  border-radius: 6px;
+  cursor: pointer;
+  font-family: 'Inter';
+  font-weight: 400;
+  font-size: 0.875rem;
+  color: var(--gray-400);
+  min-width: 36px;
+  height: 36px;
+  text-align: center;
+  line-height: 1;
+
+  &:not(:first-child):not(:last-child):not(.active):not([data-type="nav"]) {
+    width: auto; // Let content define it
+  }
+
+  &.active {
+    background-color: var(--active);
+    color: var(--success);
+    border: 1px solid var(--success);
+  }
+
+  &[data-type="nav"] {
+    min-width: 80px;
+    padding: 8px 16px;
+  }
+}
+
+
+  .ellipsis {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    color: var(--gray-400);
+    font-size: 1rem;
+    user-select: none;
+  }
+}
+
+.no-data{
+  font-family: 'Inter';
+  font-weight: 500;
+  font-size: 16px;
+  color: var(--gray-500);
+  text-align: center;
+}

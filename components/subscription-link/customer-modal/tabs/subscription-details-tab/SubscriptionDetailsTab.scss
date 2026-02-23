@@ -1,0 +1,25 @@
+.subscription-details-tab {
+  .row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-family: 'Inter';
+    .left {
+      font-weight: 600;
+      font-size: 14px;
+      color: var(--selected);
+    }
+    .right {
+      display: flex;
+      align-items: center;
+      color: var(--edit-icon);
+
+      .copy-icon {
+        margin-left: 0.7em;
+        font-size: 1.1em;
+        cursor: pointer;
+        color: var(--edit-icon);
+      }
+    }
+  }
+}

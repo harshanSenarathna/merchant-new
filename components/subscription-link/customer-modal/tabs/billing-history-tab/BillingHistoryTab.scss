@@ -1,0 +1,86 @@
+.billinghistory-tab {
+  padding: 0.7rem 0;
+  table {
+    width: 100%;
+    border-spacing: 0 0.6em;
+    font-family: 'Inter';
+    th {
+      text-align: left;
+      font-size: 14px;
+      color: var(--selected);
+      font-weight: 600;
+      padding-bottom: 0.7em;
+    }
+    td {
+      font-size: 14px;
+      color: var(--gray-hard);
+      font-weight: 400;
+      padding: 0.7em 0.1em;
+    }
+    
+    tr.error-row td {
+      padding: 0 !important;
+      background: transparent;
+    }
+    .error-box {
+      background: var(--waring-bg);
+      border-radius: 8px;
+      padding: 1rem;
+      border: 1px solid var(--failed);
+
+      .error-box-title {
+        font-weight: 500;
+        color: var(--title);
+        font-size: 12px;
+        display: flex;
+        align-items: center;
+
+        .error-icon {
+          font-size: 1.2em;
+          margin-right: 0.5em;
+          color: var(--failed);
+        }
+      }
+
+      .error-note {
+        color: var(--gray-hard);
+        font-size: 10px;
+        font-weight: 400;
+        margin-bottom: 0.7em;
+        margin-top: 2px;
+      }
+
+      .error-actions {
+        display: flex;
+        gap: 6px;
+        margin-bottom: 0.2em;
+        button {
+          width: 82px;
+          font-family: 'Inter';
+          font-size: 10px;
+          font-weight: 500;
+          border-radius: 4px;
+          padding: 6px 4px;
+          border: 1px solid var(--border-default);
+          cursor: pointer;
+          color: var(--gray-hard);
+        }
+      }
+    }
+    .declined-billrow {
+      display: flex;
+      align-items: center;
+      gap: 0.7em;
+      font-size: 1.10em;
+      font-family: 'Inter', sans-serif;
+      padding: 0.7em 0.29em 0.1em 0.29em;
+      span {
+        min-width: 90px;
+        &:first-child { min-width: 115px; font-weight: 600;}
+      }
+      .paid,
+      .date,
+      .amount { color: #212b36;}
+    }
+  }
+}

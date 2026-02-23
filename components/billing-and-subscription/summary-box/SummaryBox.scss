@@ -1,0 +1,94 @@
+/* components/billing-and-subscription/summary-box/SummaryBox.scss */
+
+.summarybox-panel {
+  border: 1px solid var(--gray-400);
+  border-radius: 8px;
+  min-width: 500px;
+  height: 150px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+
+  .summarybox-title-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .summarybox-title {
+    font-family: 'SFProDisplayMedium';
+    font-size: 24px;
+    color: var(--title);
+  }
+
+  .summarybox-action {
+    width: 130px;
+    height: 33px;
+    font-family: 'Inter';
+    font-weight: 500;
+    font-size: 14px;
+    color: var(--white);
+    background: var(--main);
+    border-radius: 4px;
+    padding: 8px;
+    cursor: pointer;
+  }
+
+    &.see-details {
+    .summarybox-action {
+      background: #ffffff;
+      color: var(--main);
+      border: 1px solid var(--main);
+    }
+  }
+
+  .summarybox-secondrow{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+  }
+
+  .summarybox-subtitle {
+    font-family: 'SFProDisplayBold';
+    color: var(--main);
+    font-size: 32px;
+  }
+
+  .summarybox-value {
+   font-family: 'SFProDisplayBold';
+    color: var(--main);
+    font-size: 32px;
+  }
+
+  .summarybox-footer {
+    font-family: 'SFProDisplayRegular';
+    font-size: 1rem;
+    color: var(--subtitle);
+  }
+
+  .summarybox-progress-wrap {
+    margin-top: 0.7rem;
+    .summarybox-progress-label {
+      font-family: 'SFProDisplayRegular';
+      font-size: 1rem;
+      color: var(--subtitle);
+      padding-top: 10px;
+    }
+
+    .summarybox-progress-value{
+      font-family: 'SFProDisplayMedium';
+    }
+    .summarybox-progress-bar-bg {
+      background: #e8eef4;
+      border-radius: 6px;
+      height: 8px;
+      width: 100%;
+      overflow: hidden;
+      .summarybox-progress-bar {
+        background: #016fd0;
+        height: 100%;
+        border-radius: 6px;
+        transition: width 0.34s;
+      }
+    }
+  }
+}

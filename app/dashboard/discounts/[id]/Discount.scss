@@ -1,0 +1,41 @@
+.discount-page {
+
+  .details-section {
+    display: flex;
+    flex-direction: row;
+    gap: 2rem;
+    margin-top: 2rem;
+
+    .left-column,
+    .right-column {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    .left-column {
+      flex: 3;
+    }
+
+    .right-column {
+      flex: 1.5;
+    }
+
+    // Responsive behavior
+    @media (max-width: 1024px) {
+      flex-direction: column;
+
+      .left-column,
+      .right-column {
+        width: 100%;
+      }
+    }
+  }
+
+  .no-data {
+    color: #999;
+    padding: 2rem;
+    text-align: center;
+    font-size: 1rem;
+  }
+}

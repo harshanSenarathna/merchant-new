@@ -1,0 +1,42 @@
+.create-subscription-layout {
+
+  .page-title {
+    font-size: 2rem;
+    font-family: 'SFProDisplayMedium';
+    padding-top: 16px;
+    margin-bottom: 16px;
+    border-bottom: 1px solid var(--border-light);
+    color: var(--title);
+  }
+
+.layout-body {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+
+  @media (min-width: 1280px) {
+    grid-template-columns: 2fr 1fr; 
+  }
+
+  .left-section {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    padding-right: 4rem;
+    border: none;
+  }
+
+  .right-section {
+    position: sticky;
+    top: 100px;
+    padding-left: 4rem;
+
+    @media (max-width: 1279px) {
+      position: static;
+      margin-top: 2rem;
+      padding-left: 0;
+    }
+  }
+}
+
+}

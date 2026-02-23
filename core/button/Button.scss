@@ -1,0 +1,21 @@
+.button {
+    width: 100%;
+    margin-top: 1rem;
+    padding: 0.5rem;
+    border-radius: 8px;
+    cursor: pointer;
+    background: var(--primary);
+    color: var(--white);
+    text-align: center;
+    border: none;
+    font-family: 'PoppinsMedium';
+  
+    &:hover {
+      background: var(--primary-dark);
+    }
+  
+    &.disabled {
+      cursor: not-allowed;
+      opacity: 0.6;
+    }
+}

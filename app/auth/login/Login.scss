@@ -1,0 +1,136 @@
+.login-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: clamp(90%, 50%, 600px);
+  margin-left: clamp(0rem, 2vw, 10rem);
+  margin-top: clamp(0rem, 5vh, 2rem);
+  font-family: 'Inter';
+  padding: 1rem;
+  box-sizing: border-box;
+}
+
+.login-wrapper {
+  width: 100%;
+  max-width: 32rem;
+}
+
+.logo {
+  width: 10rem;
+  height: 3rem;
+  margin-bottom: 3rem;
+}
+
+.back-container {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.back-icon {
+  color: var(--text-light);
+}
+
+.back-text {
+  font-size: 1rem;
+  color: var(--text-light);
+  font-weight: 400;
+  line-height: 24px;
+  
+
+  &:hover {
+    color: var(--primary);
+  }
+}
+
+.title {
+  font-size: 1.25rem;
+  margin-top: 2rem;
+  margin-bottom: 0.5rem;
+  color: var(--text-dark);
+  font-family: 'PoppinsSemiBold';
+  line-height: 24px;
+}
+
+.subtitle {
+  margin-bottom: 1.5rem;
+  font-size: 0.875rem;
+  color: var(--text-light);
+  font-weight: 400;
+  line-height: 24px;
+}
+
+.forgot-password {
+  text-align: right;
+  font-size: 0.875rem;
+  margin-top: 0.875rem;
+  cursor: pointer;
+  color: var(--primary);
+  font-family: 'Inter';
+  font-weight: 400;
+  line-height: 24px;
+
+  &:hover {
+    color: var(--primary-dark);
+  }
+}
+
+.terms-text {
+  font-size: 0.875rem;
+  margin-top: 1.5rem;
+  color: var(--text-light);
+  font-weight: 400;
+  line-height: 24px;
+}
+
+.terms-link {
+  text-decoration: underline;
+  cursor: pointer;
+  color: var(--primary);
+
+  &:hover {
+    color: var(--primary-dark);
+  }
+}
+
+.signup-text {
+  font-size: 0.875rem;
+  margin-top: 1rem;
+  color: var(--text-light);
+}
+
+.signup-link {
+  cursor: pointer;
+  color: var(--primary);
+
+  &:hover {
+    color: var(--primary-dark);
+  }
+}
+
+@media (min-width: 768px) {
+  .title {
+    font-size: 1.5rem;
+  }
+
+  .subtitle {
+    font-size: 1rem;
+  }
+
+  .back-text {
+    font-size: 1.125rem;
+  }
+
+  .forgot-password,
+  .terms-text,
+  .signup-text {
+    font-size: 1rem;
+  }
+}
+
+.error-text {
+  color: red;
+  font-size: 0.875rem;
+  margin-top: 0.25rem;
+}

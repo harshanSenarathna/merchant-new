@@ -1,0 +1,33 @@
+.stat-card {
+  padding: 16px;
+  text-align: center;
+  width: 220px;
+  height: 90px;
+  border-radius: 6px;
+  border: 1px solid var(--border-default);  
+  background: var(--white);
+
+  @media screen and (max-width: 768px) {
+    width: 100%;
+  }
+}
+
+.stat-card-title {
+  font-size: 20px;
+  font-family: 'SFProDisplayBold';
+  color: var(--title);
+
+  @media (max-width: 768px) {
+    font-size: 18px;
+  }
+}
+
+.stat-card-subtitle {
+  font-size: 14px;
+  font-family: 'SFProDisplayRegular';
+  color: var(--gray-hard);
+
+  @media (max-width: 768px) {
+    font-size: 13px;
+  }
+}

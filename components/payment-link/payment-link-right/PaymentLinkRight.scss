@@ -1,0 +1,106 @@
+.payment-link-summary {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+
+  .summary-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.25rem;
+
+    h3 {
+      font-family: 'SFProDisplayMedium';
+      font-size: 24px;
+      margin: 0;
+    }
+
+    .ref {
+      font-family: 'SFProDisplayMedium';
+      font-size: 16px;
+      color: var(--text-light);
+    }
+  }
+
+  .amount-box {
+    background-color: var(--amount-bg);
+    border: 1px solid var(--save);
+    padding: 1.25rem;
+    text-align: center;
+    border-radius: 8px;
+    margin-bottom: 1.5rem;
+
+    h2 {
+      font-family: 'Inter';
+      font-weight: 600;
+      font-size: 40px;
+      color: var(--save);
+      margin: 0;
+    }
+
+    p {
+      font-family: 'Inter';
+      font-weight: 400;
+      font-size: 14px;
+      color: var(--gray-hard);
+      margin-top: 0.25rem;
+    }
+  }
+
+  .summary-details {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    font-family: 'Inter';
+    font-weight: 500;
+    font-size: 16px;
+    color: #333;
+    margin-bottom: 2rem;
+
+    div {
+      display: flex;
+      justify-content: space-between;
+      line-height: 1.5;
+
+      strong {
+        color: var(--gray-800);
+        flex: 1;
+      }
+
+      span {
+        color: var(--gray-hard);
+        text-align: right;
+        flex: 1;
+      }
+    }
+  }
+
+  .summary-actions {
+    margin-top: auto;
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+
+
+  .cancel-btn,
+  .create-btn {
+    font-family: 'Inter';
+    font-size: 14px;
+    padding: 0.5rem 1.2rem;
+    border-radius: 4px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  .cancel-btn {
+    border: 1px solid var(--edit-icon);
+    color: var(--edit-icon);
+  }
+
+  .create-btn {
+    background: var(--save);
+    color: var(--white);
+    border: none;
+  }
+  }
+}

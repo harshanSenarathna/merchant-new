@@ -1,0 +1,124 @@
+.custom-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.custom-modal {
+  background: white;
+  padding: 2rem;
+  width: 500px;
+  max-width: 90%;
+  border-radius: 12px;
+}
+
+.modal-title {
+  font-family: 'Inter';
+  font-size: 20px;
+  font-weight: 500;
+  color: var(--title);
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.option-input-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.option-input-container {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.option-label{
+  font-family: 'Inter';
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--gray-800);
+}
+
+.option-input {
+  flex: 1;
+  padding: 8px 12px;
+  border: 1px solid var(--border-default);
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+
+  &:focus {
+    border-color: var(--save);
+  }
+}
+
+.disabled-input {
+  background-color: #f3f4f6;
+  color: #9ca3af;
+  cursor: not-allowed;
+}
+
+.icon-button {
+  border: 1px solid var(--border-default);
+  border-radius: 6px;
+  padding: 0.5rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--edit-icon);
+
+  svg {
+    width: 18px;
+    height: 18px;
+  }
+}
+
+.remove-button:hover {
+
+  background-color: #fee2e2; // light red
+  svg {
+    color: #dc2626; // red-600
+  }
+}
+
+.add-button:hover {
+  background-color: #d1fae5; // light green
+  svg {
+    color: #059669; // green-600
+  }
+}
+
+
+.modal-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 1rem;
+  margin-top: 2rem;
+
+  .cancel-btn,
+  .submit-btn {
+    font-family: 'Inter';
+    font-size: 14px;
+    padding: 0.5rem 1.2rem;
+    border-radius: 4px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  .cancel-btn {
+    border: 1px solid var(--edit-icon);
+    color: var(--edit-icon);
+  }
+
+  .submit-btn {
+    background: var(--save);
+    color: var(--white);
+    border: none;
+  }
+}

@@ -1,0 +1,66 @@
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.row1 {
+  border-bottom: 1px solid var(--border-light);
+  flex-wrap: wrap;
+}
+
+.discount-container {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.back-icon {
+  cursor: pointer;
+  font-size: 35px;
+  color: var(--title);
+
+  &:hover {
+    color: var(--primary-light);
+  }
+}
+
+.discount-info {
+  font-family: 'SFProDisplayMedium';
+  font-size: 35px;
+  color: var(--title);
+  margin-right: 10px;
+}
+
+// Responsive adjustments
+  @media (max-width: 768px) {
+    .back-icon {
+      font-size: 28px;
+    }
+
+    .discount-info {
+      font-size: 28px;
+      margin-right: 6px;
+    }
+
+    .row1 {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    .discount-container {
+      justify-content: flex-start;
+    }
+  }
+
+  @media (max-width: 480px) {
+    .discount-info {
+      font-size: 18px;
+    }
+
+    .back-icon {
+      font-size: 24px;
+    }
+  }
+

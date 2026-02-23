@@ -1,0 +1,74 @@
+.controls-section {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--border-default);
+  border-radius: 8px;
+  padding: 1.2rem 1.2rem 0 1.2rem ;
+  background: #fff;
+  box-sizing: border-box;
+
+
+.input-row {
+  display: flex;
+  flex-direction: column;
+
+
+  &.override-justify {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .field-label {
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: var(--edit-icon);
+  }
+
+  label {
+    font-weight: 500;
+  }
+}
+
+
+  .break-line {
+    border-bottom: 1px solid var(--border-default);
+    width: 100%;
+    margin: 10px 0;
+  }
+
+  .style-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    margin-top: 0.5rem;
+
+    &.single-row {
+      flex-wrap: nowrap;
+      align-items: flex-start;
+      gap: 24px;
+    }
+  }
+
+  .field-col {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    flex: 1 1 0;
+    min-width: 0;
+    max-width: 250px;
+  }
+}
+
+@media (max-width: 768px) {
+  .controls-section {
+    .style-row.single-row {
+      flex-wrap: wrap;
+    }
+
+    .field-col {
+      max-width: 100% !important;
+    }
+  }
+}

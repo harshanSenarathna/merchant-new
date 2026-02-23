@@ -1,0 +1,137 @@
+.payment-container {
+  border: 1px solid var(--gray-400);
+  border-radius: 8px;
+  padding: 16px;
+  width: 100%;
+  height: 100%;
+}
+
+.payment-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: 'SFProDisplayMedium';
+  font-size: 24px;
+  color: var(--title);
+}
+
+.add-method {
+  font-family: 'SFProDisplayRegular';
+  font-size: 20px;
+  text-decoration: none;
+  color: var(--blue-link);
+}
+
+.payment-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.payment-method {
+  display: grid;
+  grid-template-columns: 1fr 150px 150px 100px;
+  align-items: center;
+  gap: 16px;
+  padding: 12px 0;
+  border-top: 1px solid var(--gray-400);
+
+  &:first-child {
+    border-top: none;
+  }
+}
+
+.column {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.card-column {
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+
+.card-info{
+  display: flex;
+}
+
+
+.card-last4 {
+  font-family: 'SFProDisplayMedium';
+  font-size: 16px;
+  color: var(--title);
+  margin-left: 5px;
+  letter-spacing: 1px;
+}
+
+.default-btn {
+  margin-left: 12px;
+  width: 75px;
+  background: var(--gray-bg);
+  border: 0.4px solid var(--gray-hard);
+  padding: 0 8px ;
+  border-radius: 2px;
+  color: var(--gray-hard);
+  font-family: 'Inter';
+  font-weight: 500;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.mark-default {
+  margin-left: 12px;
+  font-family: 'SFProDisplayRegular';
+  font-size: 12px;
+  color: var(--blue-link);
+  background: none;
+  text-decoration: none;
+  cursor: pointer;
+
+  &:hover {
+    text-decoration: underline;
+  }
+}
+
+.exp-column {
+  font-family: 'SFProDisplayRegular';
+  color: var(--subtitle);
+  font-size: 16px;
+}
+
+.retry-column {
+  font-family: 'SFProDisplayRegular';
+  font-size: 16px;
+  color: var(--icon-green);
+
+  .auto-retry {
+    display: flex;
+    align-items: center;
+
+    .auto-icon {
+      font-size: 16px;
+      margin-right: 4px;
+    }
+  }
+
+  .empty-column {
+    height: 1.25rem;
+    width: 100%;
+  }
+}
+
+.remove-column {
+  .remove-btn {
+    font-family: 'SFProDisplayRegular';
+    color: var(--remove-red);
+    font-size: 16px;
+    border: none;
+    background: none;
+    padding: 0;
+    cursor: pointer;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+}

@@ -1,0 +1,248 @@
+@import "tailwindcss";
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+/* Inter Variable Font */
+@font-face {
+  font-family: 'Inter';
+  src: url('/fonts/Inter-VariableFont_opsz\,wght.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Montserrat Variable Font */
+@font-face {
+  font-family: 'Montserrat';
+  src: url('/fonts/Montserrat-VariableFont_wght.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Poppins ExtraLight */
+@font-face {
+  font-family: 'PoppinsExtraLight';
+  src: url('/fonts/Poppins-ExtraLight.ttf') format('truetype');
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Poppins Light */
+@font-face {
+  font-family: 'PoppinsLight';
+  src: url('/fonts/Poppins-Light.ttf') format('truetype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Poppins Regular */
+@font-face {
+  font-family: 'PoppinsRegular';
+  src: url('/fonts/Poppins-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Poppins Medium */
+@font-face {
+  font-family: 'PoppinsMedium';
+  src: url('/fonts/Poppins-Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Poppins SemiBold */
+@font-face {
+  font-family: 'PoppinsSemiBold';
+  src: url('/fonts/Poppins-SemiBold.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Poppins Bold */
+@font-face {
+  font-family: 'PoppinsBold';
+  src: url('/fonts/Poppins-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Poppins ExtraBold */
+@font-face {
+  font-family: 'PoppinsExtraBold';
+  src: url('/fonts/Poppins-ExtraBold.ttf') format('truetype');
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Poppins Black */
+@font-face {
+  font-family: 'PoppinsBlack';
+  src: url('/fonts/Poppins-Black.ttf') format('truetype');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'SFProDisplayRegular';
+  src: url('/fonts/SFPRODISPLAYREGULAR.OTF') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'SFProDisplayMedium';
+  src: url('/fonts/SFPRODISPLAYMEDIUM.OTF') format('opentype');
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'SFProDisplaySemiBold';
+  src: url('/fonts/SFPRODISPLAYSEMIBOLD.OTF') format('opentype');
+  font-weight: 600;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'SFProDisplayBold';
+  src: url('/fonts/SFPRODISPLAYBOLD.OTF') format('opentype');
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'SourceCodeProMedium';
+  src: url('/fonts/SourceCodePro-Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+
+:root {
+  --primary: #144936;
+  --primary-dark: #0BC582;
+  --primary-light: #0BC582;
+  --secondary: #00CC81;
+  --secondary-dark: #39B70D;
+  --secondary-light: #C5FFDA;
+  --text-light: #667085;
+  --text-dark: #101828;
+  --text-label:#344054;
+  --border-default:#D0D5DD;
+  --border-light:#BCBCBC;
+  --border-light-20:#BCBCBC33;
+  --cta: #23A078;
+  --cta-dark: #328565;
+  --cta-light: #8DBC5F;
+  --white: #FFFFFF;
+  --black: #000000;
+  --icon:#999999;
+  --gray-100:#F0F2F5;
+  --gray-200:#E4E7EC;
+  --gray-400:#98A2B3;
+  --gray-500:#808080;
+  --gray-600: #718096;
+  --gray-700:#475367;
+  --gray-800: #101928;
+  --gray-900:#1A202C;
+  --gray-hard: #838383;
+  --main:#052E16;
+  --title:#1E1E1E;
+  --selected: #064E3B;
+  --icon:#10B981;
+  --approved:#00994D;
+  --change-password:#006ED4;
+  --blue:#0148FF;
+  --checkbox: #008C46;
+  --status-success:#D0FFCC;
+  --status-failed: #FFCCCC;
+  --status-pending: #FFECCC;
+  --status-error: #FBEAE9;
+  --status-warning: #FEF6E7;
+  --status-na: #F2F2F7;
+  --success:#036B26;
+  --failed: #FF3B30;
+  --failed-bg: #FFEBEB;
+  --pending: #FF9500;
+  --na:#8E8E93;
+  --warning: #865503;
+  --active:#EFFFF4;
+  --link :#007AFF;
+  --icon-green: #34C759;
+  --icon-red: #FF3B30;
+  --icon-orange: #FF9500;
+  --teal: #30B0C7;
+  --teal-bg: #EBFEFF;
+  --gray-bg: #EEEEEE;
+  --dark-text: #04334D;
+  --error: #9E0A05;
+  --active-bg: #28BD6680;
+  --edit-icon: #667185;
+  --save: #004D14;
+  --create-discount: #00130C;
+  --log-row: #090909;
+  --indigo: #5856D6;
+  --success-600: #04802E;
+  --success-50:#E7F6EC;
+  --bg-success: #D8FFE2;
+  --bg-upcoming: #2196F333;
+  --bg-churn:#FF980033;
+  --bg-outstanding: #FFC10733;
+  --bg-failed:#F4433633;
+  --icon-upcoming:#2196F3;
+  --icon-churn:#FF9800;
+  --icon-outstanding:#FFC107;
+  --icon-failed: #F44336;
+  --toggle-bg: #ACFFE933;
+  --blue-bg: #00253D;
+  --notice-border: #B94B20;
+  --notice-bg: #FEFAE8;
+  --status-trialing: #AF52DE33;
+  --status-paused: #FF950033;
+  --trialing:#AF52DE;
+  --amount:#040404;
+  --primary-gray-light:#F7F9FB;
+  --black20:#1C1C1C33;
+  --block-accent-bg:#E8FFF380;
+  --block-avatar:#BEFFCF;
+  --waring-bg: #FEEEEE;
+  --subtitle:#525252;
+  --blue-link:#002EFF;
+  --remove-red: #FF2828;
+
+  --count-bg:#DDDDDD;
+  --count: #565656;
+  --amount-bg:#DEFFF6;
+  --on-development-bg:#0088FF33;
+  --on-development:#0088FF;
+  --service:#BBF7D4;
+  --count-bg:#DDDDDD;
+  --count: #565656;
+  --amount-bg:#DEFFF6;
+} 
+
+
+body {
+  background-color: var(--white);
+  color: var(--neutral-dark);
+}
+
+img {
+  width: auto;
+  height: auto;
+}
+

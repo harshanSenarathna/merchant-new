@@ -1,0 +1,272 @@
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.row1 {
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--border-light);
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.transaction-id-container {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.back-icon {
+  cursor: pointer;
+  font-size: 35px;
+  color: var(--title);
+
+  &:hover {
+    color: var(--primary-light);
+  }
+}
+
+.transaction-id {
+  font-family: 'SFProDisplayMedium';
+  font-size: 35px;
+  color: var(--title);
+  margin-right: 10px;
+}
+
+.copy-icon {
+  cursor: pointer;
+  font-size: 28px;
+  color: var(--border-light);
+  transition: color 0.2s;
+
+  &:hover {
+    color: var(--primary);
+  }
+}
+
+.transaction-info {
+  font-family: 'SFProDisplayMedium';
+  color: var(--gray-hard);
+  font-size: 16px;
+
+  .amount {
+    font-family: 'SFProDisplayMedium';
+    font-size: 16px;
+    color: var(--black);
+  }
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 14px;
+
+  button {
+    width: auto;
+    height: 36px;
+    cursor: pointer;
+    padding: 8px 16px;
+    font-family: 'Inter';
+    font-weight: 600;
+    font-size: 14px;
+    color: var(--gray-hard);
+    border: 1px solid var(--border-light);
+    border-radius: 4px;
+    line-height: 145%;
+    white-space: nowrap;
+  }
+}
+
+.row2 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding-top: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.transaction-amount-container {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.transaction-amount {
+  font-family: 'SFProDisplayMedium';
+  font-size: 35px;
+  color: var(--gray-hard);
+}
+
+.amount-value {
+  font-family: 'SFProDisplayBold';
+  font-size: 35px;
+  color: var(--title);
+}
+
+@media (max-width: 1280px){
+  .transaction-id {
+    font-size: 25px;
+  }
+
+  .back-icon {
+    font-size: 30px;
+  }
+
+  .copy-icon {
+    font-size: 28px;
+  }
+
+  .transaction-info {
+    font-size: 16px;
+  }
+
+  .transaction-info .amount {
+    font-size: 16px;
+  }
+
+  .transaction-amount {
+    font-size: 25px;
+  }
+
+  .amount-value {
+    font-size: 25px;
+  }
+
+  .actions button {
+    font-size: 14px;
+  }  
+}
+
+@media (max-width: 1024px) {
+  .transaction-id {
+    font-size: 25px;
+  }
+
+  .back-icon {
+    font-size: 30px;
+  }
+
+  .copy-icon {
+    font-size: 28px;
+  }
+
+  .transaction-info {
+    font-size: 16px;
+  }
+
+  .transaction-info .amount {
+    font-size: 16px;
+  }
+
+  .transaction-amount {
+    font-size: 25px;
+  }
+
+  .amount-value {
+    font-size: 25px;
+  }
+
+  .actions button {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 768px) {
+  .row1 {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .row1 .actions {
+    justify-content: flex-start;
+    align-self: stretch;
+    margin-top: 0.5rem;
+  }
+
+  .transaction-id {
+    font-size: 28px;
+  }
+
+  .back-icon {
+    font-size: 30px;
+  }
+
+  .copy-icon {
+    font-size: 24px;
+  }
+
+  .transaction-info {
+    font-size: 14px;
+  }
+
+  .transaction-info .amount {
+    font-size: 14px;
+  }
+
+  .transaction-amount {
+    font-size: 28px;
+  }
+
+  .amount-value {
+    font-size: 28px;
+  }
+
+  .actions button {
+    font-size: 14px;
+  }
+
+  .row2 {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .row2 .actions {
+    justify-content: flex-start;
+    align-self: stretch;
+    margin-top: 0.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .transaction-id {
+    font-size: 24px;
+  }
+
+  .back-icon {
+    font-size: 28px;
+  }
+
+  .copy-icon {
+    font-size: 24px;
+  }
+
+  .transaction-info {
+    font-size: 14px;
+  }
+
+  .transaction-info .amount {
+    font-size: 14px;
+  }
+
+  .transaction-amount {
+    font-size: 24px;
+  }
+
+  .amount-value {
+    font-size: 24px;
+  }
+
+  .actions button {
+    width: 100%;
+    font-size: 14px;
+  }
+}

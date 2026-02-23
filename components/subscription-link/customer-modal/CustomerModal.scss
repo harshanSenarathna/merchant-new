@@ -1,0 +1,115 @@
+.subscription-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1100;
+  padding: 1rem;
+}
+
+.subscription-modal-card {
+  background: white;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 780px;
+  box-shadow: 0 18px 60px rgba(0, 0, 0, 0.1);
+  padding: 1.5rem 2rem;
+  box-sizing: border-box;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  .modal-title {
+    font-family: 'SFProDisplaySemiBold';
+    font-size: 24px;
+    color: var(--title);
+
+    .status-badge {
+      margin-left: 1rem;
+      font-size: 0.85rem;
+      padding: 3px 10px;
+      border-radius: 12px;
+      background-color: #eafbe7;
+      color: #2e7d32;
+
+      &.due {
+        background-color: #fff7e0;
+        color: #ff9800;
+      }
+
+      &.failed {
+        background-color: #ffeaea;
+        color: #d32f2f;
+      }
+
+      &.refund {
+        background-color: #e3f2fd;
+        color: #1565c0;
+      }
+      // Add more cases if needed
+    }
+  }
+
+  .modal-close {
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    color: #888;
+    cursor: pointer;
+  }
+}
+
+.modal-tabs {
+  display: flex;
+  margin-top: 24px;
+  margin-bottom: 15px;
+  gap: 10px;
+
+  .modal-tab {
+    font-family:'Inter';
+    font-size: 14px;
+    font-weight: 400;
+    color: var(--gray-hard);
+    cursor: pointer;
+
+    &.active {
+      font-weight: 600;
+      border-bottom: 1px solid var(--selected);
+      color: var(--selected);
+      background-color: var(--white);
+    }
+
+    &:hover {
+    color: var(--selected);
+    }
+  }
+}
+
+.modal-tab-content {
+  padding-top: 1.3rem;
+  padding-bottom: 1.3rem;
+  min-height: 180px;
+}
+
+.modal-footer {
+  display: flex;
+  justify-content: flex-end;
+
+  .modal-close-btn {
+    font-family: 'Inter';
+    font-size: 14px;
+    padding: 0.5rem 1.2rem;
+    border-radius: 4px;
+    font-weight: 600;
+    cursor: pointer;
+    border: 1px solid var(--edit-icon);
+    color: var(--edit-icon);
+  }
+}

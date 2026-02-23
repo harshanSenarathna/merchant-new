@@ -1,0 +1,137 @@
+.leftbar {
+    width: 250px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding-top: 20px;
+    padding-bottom: 16px;
+    height: 100vh;
+    overflow-y: auto;
+    position: relative;
+    scrollbar-width: thin;
+    scrollbar-color: var(--gray-400) transparent;
+    
+  }
+
+.image-wrapper {
+  padding-left: 24px;
+  margin-bottom: 20px;
+}
+
+.onepay-image{
+  width: 114px;
+  height: 40px;
+  
+}
+
+.menu-items {
+    display: 1;
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+    gap: 4px;
+  }
+
+  .item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 25px;
+    font-size: 14px;
+    font-family: 'Inter';
+    font-weight: 400;
+    color: var(--gray-400);
+    text-decoration: none;
+    transition: background-color 0.2s, color 0.2s;
+  
+    &:hover {
+      background-color: var(--selected);
+    }
+  
+    &.active {
+      background-color: var(--selected);
+      color:var(--gray-100);
+
+      .icon {
+        color: var(--icon);
+      }
+    }
+  }
+  
+  .icon {
+    font-size: 20px;
+    color: inherit;
+  }
+
+.menu-item {
+  &.level-0 .item {
+    padding-left: 25px;
+  }
+
+  &.level-1 .item {
+    padding-left: 57px;
+  }
+
+  &.level-2 .item {
+    padding-left: 73px;
+  }
+}
+
+.submenu {
+  display: flex;
+  flex-direction: column;
+}
+
+.menu-section {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.bottom-section {
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.user-info{
+  display: flex;
+  color: var(--white);
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px;
+}
+
+.user-image-wrapper{
+  display: flex;
+  gap: 12px;
+}
+
+.user-image{
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+.user-details{
+  display: flex;
+  flex-direction: column;
+
+  .user-name{
+    font-family: Inter;
+    font-weight: 600;
+    font-size: 14px;
+  }
+
+  .user-email{
+    font-family: Inter;
+    font-weight: 400;
+    font-size: 14px;
+
+  }
+}
+
+.user-logout{
+  font-size: 25px;
+}

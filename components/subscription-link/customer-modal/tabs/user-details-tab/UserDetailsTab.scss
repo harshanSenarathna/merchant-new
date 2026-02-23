@@ -1,0 +1,64 @@
+.userdetails-tab {
+  .userdetails-row {
+    display: flex;
+    gap: 1.4rem;
+    margin-bottom: 1rem;
+  }
+  .userdetails-block {
+    flex: 1;
+    background: var(--block-accent-bg);
+    border: 1px solid var(--border-light);
+    width: 350px;
+    padding: 0.8em 1em;
+    border-radius: 8px;
+  }
+
+  .user-name {
+    font-family: 'Inter';
+    font-size: 32px;
+    color: var(--selected);
+    font-weight: 600;
+  }
+  .user-email {
+      font-family: 'Inter';
+      font-size: 12px;
+      font-weight: 400;
+      color: var(--gray-hard);
+  }
+
+.userdetails-info {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+  margin-top: 1.6rem;
+
+  .info-row {
+    display: flex;
+    gap: 2rem;
+
+    .info-block {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+
+      .info-label {
+        font-family: 'Inter', sans-serif;
+        font-size: 13px;
+        font-weight: 600;
+        color: var(--selected, #157347);
+        margin-bottom: 0.2rem;
+      }
+      .info-value {
+        font-family: 'Inter', sans-serif;
+        font-size: 14px;
+        font-weight: 400;
+        color: var(--gray-hard, #555);
+        line-height: 1.5;
+        word-break: break-word;
+      }
+    }
+  }
+}
+
+
+}

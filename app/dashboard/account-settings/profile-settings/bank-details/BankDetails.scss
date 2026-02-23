@@ -1,0 +1,41 @@
+.bank-account {
+    margin-top: 1rem;
+    justify-content: center;
+    display: flex;
+  
+    .bank-account-text {
+      color: var(--blue);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      font-family: 'PoppinsMedium';
+      font-size: 14px;
+  
+      .add-icon {
+        font-size: 1.2rem;
+        margin-right: 0.4rem;
+      }
+  
+      &:hover {
+        text-decoration: underline;
+      }
+    }
+  }
+  
+  .dashboard-select {
+    width: 100%;
+    height: 39px;
+    padding-left: 12px;
+    border-width: 1px;
+    border-style: solid;
+    border-color: var(--gray-600);
+    border-radius: 5px;
+    background-color: var(--white);
+    outline: none;
+    padding: 0 10px;
+    font-family: 'PoppinsRegular';
+    font-size: 13px;
+  
+  }
+
+  

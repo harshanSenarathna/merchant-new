@@ -1,0 +1,78 @@
+  .timeline-item {
+    display: flex;
+    align-items: flex-start;
+    position: relative;
+    padding-left: 32px;
+    margin-bottom: 18px;
+
+  &::before {
+    content: '';
+    position: absolute;
+    left: 8px;
+    top: 40px;
+    bottom: -24px;
+    width: 2px;
+    background-color: var(--border-light);
+    z-index: 0;
+  }
+
+
+    &:last-child::before {
+      display: none;
+    }
+
+    .icon {
+      position: absolute;
+      left: 0;
+      top: -5%;
+      width: 18px;
+      height: 18px;
+      transform: translateY(100%);
+      color: var(--border-light);
+      svg {
+        display: block;
+      }
+
+      &.orange {
+        color: var(--icon-orange);
+      }
+
+      &.green {
+        color: var(--icon-green);
+      }
+
+      &.red {
+        color: var(--icon-red);
+      }
+
+      &.gray {
+        color: var(--border-light);
+      }
+    }
+
+    .content {
+      font-family: 'SFProDisplayMedium';
+      .text {
+        font-size: 16px;
+        color: var(--gray-hard);
+        font-weight: 500;
+      }
+
+      .timestamp {
+        font-size: 14px;
+        color: var(--border-light);
+        margin-top: 2px;
+      }
+
+      .subtext{
+        font-size: 14px;
+        color: var(--border-light);
+      }
+    }
+
+    &.completed {
+      .icon {
+        color: var(--completed);
+      }
+    }
+  }

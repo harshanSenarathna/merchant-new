@@ -1,0 +1,83 @@
+.tokenization-card {
+
+.tokenization-card-title{
+  font-family: 'SFProDisplayBold';
+  font-size: 20px;
+  color: var(--title);
+  border-bottom: 1px solid var(--border-light);
+  margin-bottom: 1rem;
+}
+
+
+  .card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: var(--border-light-20);
+    border-radius: 4px;
+    padding: 0.75rem 1rem;
+    margin-bottom: 0.75rem;
+
+    &.default {
+      border-color: #1a73e8;
+      background-color: #e3f2fd;
+    }
+
+    .card-info {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+
+      img {
+        height: 24px;
+        width: auto;
+      }
+
+      .card-label {
+        font-family: 'SFProDisplayMedium';
+        font-size: 14px;
+        color: var(--title);
+      }
+
+      .default-badge {
+        background-color: var(--teal-bg);
+        color: var(--teal);
+        padding: 8px;
+        border-radius: 4px;
+        margin-left: 0.5rem;
+        font-family: 'Inter';
+        font-weight: 500;
+        font-size: 12px;
+      }
+    }
+
+    .card-expiry {
+      font-family: 'SFProDisplayRegular';
+      font-size: 14px;
+      color: var(--gray-hard);
+    }
+
+        .card-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+
+      .card-expiry {
+        font-family: 'SFProDisplayRegular';
+        font-size: 14px;
+        color: var(--gray-hard);
+      }
+
+      .delete-icon {
+        font-size: 18px;
+        color: var(--gray-hard);
+        cursor: pointer;
+        transition: color 0.2s ease;
+
+        &:hover {
+          color: #d11a2a;
+        }
+      }
+    }
+  }
+}

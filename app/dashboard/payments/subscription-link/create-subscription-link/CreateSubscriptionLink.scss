@@ -1,0 +1,188 @@
+.create-subscription-layout {
+
+  .create-subscription-header{
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    border-bottom: 1px solid var(--border-light);
+
+      .back-icon {
+        cursor: pointer;
+        font-size: 35px;
+        color: var(--title);
+
+        &:hover {
+          color: var(--primary-light);
+        }
+      }
+    
+      .page-title {
+        font-size: 2rem;
+        font-family: 'SFProDisplayMedium';
+        padding-top: 16px;
+        margin-bottom: 16px;
+        color: var(--title);
+      }
+  }
+
+  .layout-body {
+    display: grid;
+    grid-template-columns: 1fr;
+    padding-top: 1rem;
+
+    @media (min-width: 1280px) {
+      grid-template-columns: 1fr 1fr; // 50% - 50%
+    }
+
+    .left-section {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+      border-right: 1px solid var(--border-light);
+      padding-right: 2rem;
+    }
+
+    .right-section {
+      position: sticky;
+      top: 100px;
+      padding-left: 2rem;
+      display: flex;
+      justify-content: center;
+      @media (max-width: 1279px) {
+        position: static;
+        margin-top: 2rem;
+        padding-left: 0;
+      }
+    }
+  }
+}
+
+.general-form {
+  display: flex;
+  flex-direction: column;
+
+  .form-header{
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .section-title {
+    font-family: 'SFProDisplaySemiBold';
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 12px;
+    margin-top: 1.5rem;
+  }
+
+  .apply-template-button{
+    font-family: 'Inter';
+    font-weight: 400;
+    color: var(--icon);
+    font-size: 14px;
+    cursor: pointer;
+  }
+
+  .text-area {
+    min-height: 120px;
+    width: 100%;
+  }
+
+  .row-2col {
+    display: flex;
+    align-items: flex-end;
+    gap: 20px;
+    flex-wrap: wrap;
+    width: 100%;
+
+    > * {
+      flex: 1;
+      min-width: 240px;
+    }
+
+    &.align-start {
+      align-items: flex-start;
+    }
+
+      .col {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+      }
+
+      .formfield-wrapper {
+        min-height: 50px; // Ensure space for date input
+      }
+
+  }
+
+  .row-1col {
+    display: flex;
+    flex-direction: column;
+  }
+
+.row-3col {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  width: 100%;
+}
+
+.schedule{
+  display: flex;
+  gap: 1.5rem;
+  width: 100%;
+}
+
+.date-picker{
+  width: 50%;
+}
+}
+
+@media (max-width: 1279px) {
+  .create-subscription-layout .layout-body .left-section {
+    border-right: none;
+    padding-right: 0;
+  }
+}
+
+@media (max-width: 1024px) {
+  .create-subscription-layout {
+    .layout-body {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .layout-body .left-section {
+      padding-right: 0;
+      border-right: none;
+    }
+
+    .layout-body .right-section {
+      padding-left: 0;
+      margin-top: 2rem;
+    }
+  }
+
+  .general-form {
+    .row-2col,
+    .row-3col,
+    .schedule {
+      flex-direction: column !important;
+      display: flex !important;
+      gap: 1rem;
+    }
+
+    .row-2col > *,
+    .row-3col > *,
+    .schedule > * {
+      width: 100% !important;
+      min-width: unset;
+    }
+
+    .date-picker {
+      width: 100%;
+    }
+  }
+}

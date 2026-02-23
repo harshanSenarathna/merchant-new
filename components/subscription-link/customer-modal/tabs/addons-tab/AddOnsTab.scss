@@ -1,0 +1,59 @@
+.addons-tab {
+  padding: 0.6em 0;
+  .addon-row {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    border-radius: 5px;
+    border: 1px solid var(--border-default);
+    padding: 1rem;
+    margin-bottom: 1rem;
+    font-family: 'Inter';
+
+    .addon-title {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--selected);
+    }
+    .addon-desc {
+      font-size: 10px;
+      font-weight: 400;
+      color: var(--gray-hard);
+      width: 310px;
+    }
+    .addon-amount {
+      font-weight: 600;
+      font-size: 14px;
+      white-space: nowrap;
+      color: var(--selected);
+    }
+  }
+
+  .addons-last-row {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 1rem;
+    padding-top: 0.8rem;
+  }
+
+  .addons-total-row {
+    min-width: 260px;
+    max-width: 360px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: 'Inter';
+    color: var(--amount);
+    gap: 1rem;
+
+    .addons-total-label {
+      font-size: 14px;
+      font-weight: 500;
+    }
+
+    .addons-total-amount {
+      font-size: 20px;
+      font-weight: 700;
+    }
+  }
+}

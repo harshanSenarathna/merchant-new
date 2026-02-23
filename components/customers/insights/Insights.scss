@@ -1,0 +1,32 @@
+.insights {
+
+.insights-title{
+  font-family: 'SFProDisplayBold';
+  font-size: 20px;
+  color: var(--title);
+  border-bottom: 1px solid var(--border-light);
+  margin-bottom: 1rem;
+}
+
+  div {
+    margin-bottom: 0.75rem;
+
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
+
+  .label {
+    font-family: 'SFProDisplayBold';
+    font-size: 14px;
+    color: var(--title);
+    font-size: 0.85rem;
+    margin-bottom: 0.25rem;
+  }
+
+  .value {
+    font-family: 'SFProDisplayRegular ';
+    color: var(--gray-hard);
+    font-size: 14px;
+  }
+}

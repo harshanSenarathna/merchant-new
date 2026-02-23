@@ -1,0 +1,24 @@
+.tab-switcher {
+  display: flex;
+  margin-top: 24px;
+  margin-bottom: 15px;
+  gap: 10px;
+
+  .tab-btn {
+    font-family:'Inter';
+    font-size: 14px;
+    font-weight: 400;
+    color: var(--gray-hard);
+    cursor: pointer;
+    &.active {
+      font-weight: 600;
+      border-bottom: 1px solid var(--selected);
+      color: var(--selected);
+      background-color: var(--white);
+    }
+
+    &:hover {
+    color: var(--selected);
+    }
+  }
+}

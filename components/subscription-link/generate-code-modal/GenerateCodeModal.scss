@@ -1,0 +1,89 @@
+.custom-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+
+.custom-modal {
+  background: white;
+  padding: 0 1.25rem;    // reduced from 2rem
+  width: 872px;
+  max-width: 90%;
+  max-height: 100vh;       // ✅ constrain height to 90% of viewport
+  overflow-y: auto; 
+  border-radius: 12px;
+  box-sizing: border-box;
+}
+
+.modal-title {
+  font-family:'Inter';
+  font-size: 36px;
+  font-weight: 600;
+  text-align: center;
+  color: var(--save);
+
+  .subtitle {
+    display: block;
+    font-weight: 400;
+    color: var(--edit-icon);
+    font-size: 16px;
+  }
+}
+
+.modal-content {
+  display: flex;
+  gap: 18px;          // reduced from 24px
+  margin-top: 14px;   // reduced from 24px
+}
+
+/* Left Panel — ButtonStyleControls */
+.modal-controls {
+  flex: 2;
+  min-width: 0; // helps content wrap properly
+}
+
+/* Right Panel — PreviewBox */
+.modal-preview {
+  flex: 1;
+  min-width: 0;
+}
+
+
+.generate-btn {
+  margin-top: 24px;
+  width: 100%;
+  padding: 11px;
+  font-family: 'Inter';
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 4px;
+  background: var(--save);
+  color: #fff;
+  cursor: pointer;
+}
+
+.modal-actions{
+    display: flex;
+    justify-content: flex-end;
+    margin: 12px 0;
+}
+  .close-btn {
+    font-family: 'Inter';
+    font-size: 14px;
+    padding: 0.5rem 1.2rem;
+    border-radius: 4px;
+    font-weight: 600;
+    cursor: pointer;
+    border: 1px solid var(--edit-icon);
+    color: var(--edit-icon);
+  }
+
+  .cancel-btn {
+    border: 1px solid var(--edit-icon);
+    color: var(--edit-icon);
+  }

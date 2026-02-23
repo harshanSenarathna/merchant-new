@@ -1,0 +1,59 @@
+.details-section {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: 24px;
+  width: 100%;
+  margin-top: 2rem;
+}
+
+.details-section-left,
+.details-section-right {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+
+@media (max-width: 1024px) {
+  .details-section {
+    flex-direction: column;
+  }
+
+  .details-section-left,
+  .details-section-right {
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .transaction-page {
+    padding: 16px;
+  }
+
+  .details-section {
+    gap: 16px;
+    margin-top: 1.5rem;
+  }
+
+  .details-section-left,
+  .details-section-right {
+    gap: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .transaction-page {
+    padding: 12px;
+  }
+
+  .details-section {
+    margin-top: 1rem;
+  }
+
+  .details-section-left,
+  .details-section-right {
+    gap: 12px;
+  }
+}
